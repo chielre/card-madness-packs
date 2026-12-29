@@ -110,5 +110,12 @@
         "A person who calls themselves empathetic",
         "A personal leadership course for 899 euros",
         "A company culture built on fear and Slack"
+    ],
+    "czar_questions": [
+        "Who opened a beer most recently?",
+        "Who had a hangover most recently?",
+        "Who sent a text they regretted most recently?",
+        "Who has the worst ex?",
+        "Who here would get arrested first?"
     ]
 }

@@ -218,5 +218,12 @@
         "the law student with way too much confidence",
         "the medical student with sleep deprivation",
         "the IT student without working Wi-Fi"
+    ],
+    "czar_questions": [
+        "Who skipped a class most recently?",
+        "Who handed something in right before the deadline most recently?",
+        "Who was in the library most recently?",
+        "Who passed a test without studying most recently?",
+        "Who fell asleep during a class most recently?"
     ]
 }

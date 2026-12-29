@@ -110,5 +110,12 @@
         "Een persoon die zichzelf empathisch noemt",
         "Een cursus persoonlijk leiderschap van 899 euro",
         "Een bedrijfscultuur gebouwd op angst en Slack"
+    ],
+    "czar_questions": [
+        "Wie heeft er het laatst een biertje opengetrokken?",
+        "Wie had er het laatst een kater?",
+        "Wie heeft er het laatst een berichtje gestuurd waar die spijt van had?",
+        "Wie heeft de slechtste ex?",
+        "Wie zou hier als eerste gearresteerd worden?"
     ]
 }
