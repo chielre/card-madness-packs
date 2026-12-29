@@ -271,5 +271,12 @@
         "hun probleem",
         "totale chaos",
         "de grote fout"
+    ],
+    "czar_questions": [
+        "Wie is er het laatst op vakantie geweest?",
+        "Wie is er vandaag als eerste opgestaan?",
+        "Wie heeft er het laatst voor een ander gekookt?",
+        "Wie heeft de meeste ongelezen berichten?",
+        "Wie kwam er het laatst ergens te laat?"
     ]
 }

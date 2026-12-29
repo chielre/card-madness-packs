@@ -271,5 +271,12 @@
     "their problem",
     "total chaos",
     "the big mistake"
-  ]
+  ],
+    "czar_questions": [
+        "Who went on holiday most recently?",
+        "Who got up first today?",
+        "Who cooked for someone else most recently?",
+        "Who has the most unread messages?",
+        "Who was late for something most recently?"
+    ]
 }
