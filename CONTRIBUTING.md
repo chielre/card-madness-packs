@@ -44,3 +44,23 @@ Found a bug, typo, broken metadata, or missing content?
 ## Pack format (required)
 
 _Documentation coming soon, refer to cm\_ packs_
+
+### Czar questions (optional)
+
+A host can let the players vote on who becomes the czar. The question comes from the selected packs, for example "Who went on holiday most recently?". Add them as `czar_questions` to every file in `cards/`:
+
+```json
+{
+    "black": [],
+    "white": [],
+    "czar_questions": [
+        "Who went on holiday most recently?"
+    ]
+}
+```
+
+* We recommend **3 to 6 questions** per pack, but the number is up to you.
+* The answer must always be the name of a player, so start with "Who".
+* Players can also vote for themselves.
+* Keep the questions on the same line in every language, just like the cards.
+* `:name` and `:answer` do not work in these questions.

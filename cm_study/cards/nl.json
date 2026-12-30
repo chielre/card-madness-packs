@@ -218,5 +218,12 @@
         "de rechtenstudent met veel te veel zelfvertrouwen",
         "de geneeskundestudent met slaaptekort",
         "de ICT'er zonder werkende wifi"
+    ],
+    "czar_questions": [
+        "Wie heeft er het laatst een les overgeslagen?",
+        "Wie leverde er het laatst iets in vlak voor de deadline?",
+        "Wie zat er het laatst in de bibliotheek?",
+        "Wie heeft er het laatst een toets gehaald zonder te leren?",
+        "Wie is er het laatst in slaap gevallen tijdens een les?"
     ]
 }
