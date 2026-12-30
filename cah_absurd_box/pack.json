@@ -1,0 +1,31 @@
+{
+    "id": "cah_absurd_box",
+    "name": "Cards Against Humanity: Absurd Box",
+    "description": "The Absurd Box expansion of Cards Against Humanity, with the strangest and most absurd cards.",
+    "translations": {
+        "en": {
+            "name": "Cards Against Humanity: Absurd Box",
+            "description": "The Absurd Box expansion of Cards Against Humanity, with the strangest and most absurd cards."
+        },
+        "nl": {
+            "name": "Cards Against Humanity: Absurd Box",
+            "description": "De Absurd Box-uitbreiding van Cards Against Humanity, met de vreemdste en meest absurde kaarten."
+        }
+    },
+    "nsfw": true,
+    "author": {
+        "name": "Cards Against Humanity",
+        "link": "https://www.cardsagainsthumanity.com"
+    },
+    "language": {
+        "fallback": "en",
+        "supported_languages": [
+            "nl",
+            "en"
+        ]
+    },
+    "background": [
+        "#000000",
+        "#000000"
+    ]
+}
