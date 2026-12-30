@@ -1,0 +1,31 @@
+{
+    "id": "cah_base",
+    "name": "Cards Against Humanity",
+    "description": "The original base set of Cards Against Humanity. A party game for horrible people.",
+    "translations": {
+        "en": {
+            "name": "Cards Against Humanity",
+            "description": "The original base set of Cards Against Humanity. A party game for horrible people."
+        },
+        "nl": {
+            "name": "Cards Against Humanity",
+            "description": "De originele basisset van Cards Against Humanity. Een partyspel voor vreselijke mensen."
+        }
+    },
+    "nsfw": true,
+    "author": {
+        "name": "Cards Against Humanity",
+        "link": "https://www.cardsagainsthumanity.com"
+    },
+    "language": {
+        "fallback": "en",
+        "supported_languages": [
+            "nl",
+            "en"
+        ]
+    },
+    "background": [
+        "#000000",
+        "#000000"
+    ]
+}
